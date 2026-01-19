@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Quản Lý Nhân Viên</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="bg-light">
+
+  <div class="container mt-4">
+    <h2 class="text-center mb-4">QUẢN LÝ NHÂN VIÊN</h2>
+
+    <!-- FORM -->
+    <div class="card mb-4">
+      <div class="card-header bg-primary text-white">Thêm nhân viên</div>
+      <div class="card-body">
+
+        <div class="row g-3">
+          <div class="col-md-4">
+            <input id="taiKhoan" class="form-control" placeholder="Tài khoản">
+            <span class="text-danger" id="errTaiKhoan"></span>
+          </div>
+
+          <div class="col-md-4">
+            <input id="hoTen" class="form-control" placeholder="Họ tên">
+            <span class="text-danger" id="errHoTen"></span>
+          </div>
+
+          <div class="col-md-4">
+            <input id="email" class="form-control" placeholder="Email">
+            <span class="text-danger" id="errEmail"></span>
+          </div>
+
+          <div class="col-md-4">
+            <input id="matKhau" type="password" class="form-control" placeholder="Mật khẩu">
+            <span class="text-danger" id="errMatKhau"></span>
+          </div>
+
+          <div class="col-md-4">
+            <input id="ngayLam" type="date" class="form-control">
+            <span class="text-danger" id="errNgayLam"></span>
+          </div>
+
+          <div class="col-md-4">
+            <input id="luongCoBan" type="number" class="form-control" placeholder="Lương cơ bản">
+            <span class="text-danger" id="errLuong"></span>
+          </div>
+
+          <div class="col-md-4">
+            <select id="chucVu" class="form-select">
+              <option value="">Chức vụ</option>
+              <option>Giám đốc</option>
+              <option>Trưởng Phòng</option>
+              <option>Nhân Viên</option>
+            </select>
+            <span class="text-danger" id="errChucVu"></span>
+          </div>
+
+          <div class="col-md-4">
+            <input id="gioLam" type="number" class="form-control" placeholder="Giờ làm trong tháng">
+            <span class="text-danger" id="errGioLam"></span>
+          </div>
+
+          <div class="col-md-4 d-grid">
+            <button id="btnThemNV" class="btn btn-success">
+              Thêm nhân viên
+            </button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SEARCH -->
+    <input id="txtSearch" class="form-control mb-3"
+      placeholder="Tìm theo loại: xuất sắc, giỏi, khá...">
+
+    <!-- TABLE -->
+    <table class="table table-bordered text-center">
+      <thead class="table-dark">
+        <tr>
+          <th>Tài khoản</th>
+          <th>Họ tên</th>
+          <th>Email</th>
+          <th>Chức vụ</th>
+          <th>Tổng lương</th>
+          <th>Loại NV</th>
+          <th>Hành động</th>
+        </tr>
+      </thead>
+      <tbody id="tblDanhSachNV"></tbody>
+    </table>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- GIỮ MODULE -->
+  <script type="module" src="/js/index.js"></script>
+</body>
+
+</html>
